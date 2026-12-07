@@ -58,7 +58,7 @@ The board at [councilof.ai/board](https://councilof.ai/board) shows 22 axes, hun
 ## Post 3: EU AI Act Article 50, Measured
 # EU AI Act Article 50, Measured: A 417-Provision Tool That Doesn't Phone Home
 
-Article 50 of the EU AI Act requires AI-generated content to be "marked in a machine-readable way and detectable as artificially generated or manipulated." That is one sentence. It has 47 sub-paragraphs, 89 exceptions, and 281 cross-references to other articles.
+Article 50 of the EU AI Act requires AI-generated content to be "marked in a machine-readable way and detectable as artificially generated or manipulated." Regulation (EU) 2024/1689 Article 50 sets distinct transparency obligations across 7 paragraphs covering provider machine-readable marking, deployer deepfake/synthetic-text disclosure, narrow assistive/lawful/editorial exceptions, and links into the broader 113-Article (417-provision) Act.
 
 CSOAI's [eu-ai-act-compliance-mcp](https://pypi.org/project/eu-ai-act-compliance-mcp/) is a Python MCP server that ships **417 provisions from EUR-Lex**, indexed in SQLite FTS5, searchable in milliseconds. No API calls. No data leaves your machine.
 
@@ -75,7 +75,7 @@ Three tools:
 
 **Why measurement, not certification:** CSOAI does not certify your AI. It measures which provisions apply, on what dates, and against what criteria. The measurement is signed. The signature is yours. The auditor can be anyone.
 
-This is the same pattern CSOAI applies to all 22 governance axes. **Measurement is portable. Certification is rented.**
+This is the same pattern CSOAI applies to the GSPC measurement axes (34 axes live at councilof.ai/api/gspc). **Measurement is portable. Certification is rented.**
 
 ---
 
@@ -119,7 +119,7 @@ That's the gap GSPC fills.
 The CSOAI board lives at `councilof.ai/board`. It shows every measurement we've issued. The whole thing — including signature verification — fits in a single HTTP request:
 
 ```bash
-curl -s https://councilof.ai/api/gspc | jq '.cards | length'
+curl -s https://councilof.ai/api/gspc | jq '.axes | length'
 ```
 
 That tells you how many signed cards exist. Want to verify one?
